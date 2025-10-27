@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biuro turystyczne</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="wczasy.html">Wczasy</a></li>
+            <li><a href="wycieczki.html">Wycieczki</a></li>
+            <li><a href="allinclusive.html">All inclusive</a></li>
+        </ul>
+    </nav>      
+    <main>
+        <aside>
+            <h3>Twój cel wyprawy</h3>               
+                <form action="skrypt2.php" method="post">
+                    <label for="miejsce">Miejsce wycieczki</label>
+                    <br>
+                    <select name="moja_lista"> 
+                        <option value="opcja1">Malbork</option>
+                        <option value="opcja2">Gdańsk</option> 
+                        <option value="opcja3">Gdynia</option>
+                    </select> Ile dorosłych?
+                    <br>
+                    <label for=""> 
+                        <input type="number" name="" id="">
+                    </label>
+                    <br>
+                    Ile dzieci?
+                    <br>
+                    <label for="">
+                        <input type="number" name="" id="">
+                    </label>
+                    <br>
+                    Termin
+                    <br>
+                    <label for="">
+                        <input type="date" name="" id="">
+                    </label>
+                    <br>
+                    <button type="button">Symulacja ceny</button>
+                </form>
+                <h4>Koszt wycieczki</h4>
+        </aside>
+        <section>
+            <h3>Wycieczki</h3>
+        </section>
+    </main>
+    <footer>
+        <p>Autor: Marcin Kowal</p>
+    </footer>
+</body>
+</html>
